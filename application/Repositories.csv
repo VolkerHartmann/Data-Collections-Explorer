@@ -94,3 +94,5 @@ ULB Darmstadt;ELN Finder;Catalogue;Interdisciplinary;yes;no;n/a;n/a;https://eln-
 DLR-TS;DLR Digitaler Atlas;Catalogue;Interdisciplinary;partially;no;n/a;n/a;https://ts.dlr.de/geonetwork/srv/ger/catalog.search#/home;Metadata catalogue (Geonetwork) for spatially referenced resources.
 TU Darmstadt;TUstorage;Repository;Interdisciplinary;yes;no;;;https://tustorage.ulb.tu-darmstadt.de;Repository which provides access to research documents for use in text and data mining applications. Currently in pilot operation.
 PTB;PTB-OAR;Institutional Repository;Metrology;yes;yes;;;https://oar.ptb.de;Open Access repository of the German Physikalisch-Technische Bundesanstalt
+Leibniz Institute for Plasma Science and Technology(INP);INPTDAT;Repository;Plasma Science;yes;yes;n/a;1;https://www.inptdat.de;Research data repository for applied plasma physics and plasma medicine.
+HZDR;Rossendorf Expert System for Surface and Sorption Thermodynamics;Institutional Repository;Earth and environmental science;yes;no;n/a;n/a;https://www.hzdr.de/res3t;Bibliography and institutional repository for thermodynamic sorption of minerals.
